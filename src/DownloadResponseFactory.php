@@ -319,9 +319,7 @@ final class DownloadResponseFactory
         $info = new finfo(FILEINFO_MIME_TYPE);
         $mimeType = @$info->file($filePath) ?: null;
 
-        if ($mimeType === null) {
-            $mimeType = self::MIME_APPLICATION_OCTET_STREAM;
-        }
+        $mimeType ??= self::MIME_APPLICATION_OCTET_STREAM;
 
         return $mimeType;
     }
@@ -343,7 +341,7 @@ final class DownloadResponseFactory
      * Asserts that disposition value is correct.
      *
      * @param string $disposition Disposition value.
-     * @psalm-assert ContentDispositionHeader::ATTACHMENT | ContentDispositionHeader::INLINE $disposition
+     * @phpstan-assert ContentDispositionHeader::ATTACHMENT | ContentDispositionHeader::INLINE $disposition
      * @throws InvalidArgumentException When disposition value is incorrect.
      */
     private function assertDisposition(string $disposition): void

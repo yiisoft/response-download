@@ -2,6 +2,7 @@
 
 ## 1.1.1 under development
 
+- Chg #43: Replace Psalm with PHPStan (@dyaskur)
 - New #2: Add range request support (@samdark)
 - Enh #38: Explicitly import functions and constants in "use" section (@vjik)
 
