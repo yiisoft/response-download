@@ -1,5 +1,9 @@
 # Yii PSR-7 Download Response Factory Change Log
 
+## 1.2.1 under development
+
+- no changes in this release.
+
 ## 1.2.0 December 15, 2026
 
 - New #2: Add range request support (@samdark)
