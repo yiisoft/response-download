@@ -12,8 +12,6 @@
 [![Code Coverage](https://codecov.io/gh/yiisoft/response-download/branch/master/graph/badge.svg)](https://codecov.io/gh/yiisoft/response-download)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fyiisoft%2Fresponse-download%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/yiisoft/response-download/master)
 [![static analysis](https://github.com/yiisoft/response-download/workflows/static%20analysis/badge.svg)](https://github.com/yiisoft/response-download/actions?query=workflow%3A%22static+analysis%22)
-[![type-coverage](https://shepherd.dev/github/yiisoft/response-download/coverage.svg)](https://shepherd.dev/github/yiisoft/response-download)
-[![psalm-level](https://shepherd.dev/github/yiisoft/response-download/level.svg)](https://shepherd.dev/github/yiisoft/response-download)
 
 The package provides a factory to help forming file download PSR-7 response.
 

@@ -63,7 +63,7 @@ final class ByteRangeStream implements StreamInterface
         return $this->stream->detach();
     }
 
-    public function getSize(): ?int
+    public function getSize(): int
     {
         return $this->size;
     }

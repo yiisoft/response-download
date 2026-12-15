@@ -3,6 +3,8 @@
 ## 1.1.1 under development
 
 - New #2: Add range request support (@samdark)
+- Chg #43: Replace Psalm with PHPStan (@dyaskur, @vjik)
+- Enh #43: Narrow `ByteRangeStream::getSize()` return type from `int|null` to `int` (@dyaskur)
 - Enh #38: Explicitly import functions and constants in "use" section (@vjik)
 
 ## 1.1.0 April 09, 2026

@@ -341,7 +341,7 @@ final class DownloadResponseFactory
      * Asserts that disposition value is correct.
      *
      * @param string $disposition Disposition value.
-     * @psalm-assert ContentDispositionHeader::ATTACHMENT | ContentDispositionHeader::INLINE $disposition
+     * @phpstan-assert ContentDispositionHeader::ATTACHMENT | ContentDispositionHeader::INLINE $disposition
      * @throws InvalidArgumentException When disposition value is incorrect.
      */
     private function assertDisposition(string $disposition): void
