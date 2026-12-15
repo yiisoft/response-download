@@ -319,7 +319,9 @@ final class DownloadResponseFactory
         $info = new finfo(FILEINFO_MIME_TYPE);
         $mimeType = @$info->file($filePath) ?: null;
 
-        $mimeType ??= self::MIME_APPLICATION_OCTET_STREAM;
+        if ($mimeType === null) {
+            $mimeType = self::MIME_APPLICATION_OCTET_STREAM;
+        }
 
         return $mimeType;
     }
