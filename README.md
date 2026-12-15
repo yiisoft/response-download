@@ -17,7 +17,8 @@ The package provides a factory to help forming file download PSR-7 response.
 
 ## Requirements
 
-- PHP 8.1 or higher.
+- PHP 8.1 - 8.6.
+- `fileinfo` PHP extension.
 
 ## Installation
 
